@@ -1,6 +1,6 @@
 # A modular recurrence with bounded, varying increments
 
-[Lean 4 proof](Varying.lean) · [Earlier note on constant increments](https://github.com/milarapa2/a330715-stabilization) · [OEIS A330715](https://oeis.org/A330715)
+[Read the note (PDF)](Varying.pdf) · [Lean 4 proof](Varying.lean) · [Earlier note on constant increments](https://github.com/milarapa2/a330715-stabilization) · [OEIS A330715](https://oeis.org/A330715) · Archived on Zenodo: [doi:10.5281/zenodo.25191676](https://doi.org/10.5281/zenodo.25191676)
 
 **The remainder eventually reduces to one subtraction, even when the increments change at every step.** There is a uniform bound on the number of exceptions. The last exception can nevertheless occur arbitrarily late.
 
@@ -72,3 +72,7 @@ The formalization starts with the shifted sequence $A$ and allows any positive s
 The original OEIS sequence uses lag two, three initial ones and a constant increment of one. [Left to Solve](https://lefttosolve.com/p/oeis-a330715) records a formal solution for those fixed parameters. This follow-up studies arbitrary lags and bounded nonnegative inputs, including zeros. The earlier constant-increment result gives sharper time thresholds under its stronger hypotheses.
 
 This AI-assisted research note has not undergone journal peer review. No priority claim is made. References to earlier treatments are welcome.
+
+## How to cite
+
+Vít Pechlát, *A modular recurrence with bounded, varying increments*, Zenodo, 2026. https://doi.org/10.5281/zenodo.25191676
